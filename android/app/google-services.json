@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "994000328102",
+    "project_id": "klikk-57548",
+    "storage_bucket": "klikk-57548.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994000328102:android:da52c09b6b6bc0b626ab67",
+        "android_client_info": {
+          "package_name": "com.example.klikk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA3JZCKzE71SfRzRlKEahDOYfYSY6lht8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
