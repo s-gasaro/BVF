@@ -1,17 +1,30 @@
-# klikk
+# BVF — BougeVersForme
 
-A new Flutter project.
+A sports opportunity marketplace for the ALU ecosystem, built with Flutter and Firebase. Teams post sport opportunities; athletes discover ones matched to their skills and apply; teams review applicants ranked by fit.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Role-based authentication (athlete, team, admin)
+- Skill matching — opportunities ranked by how well they fit an athlete's skills
+- Application pipeline: applied → shortlisted → interview → accepted / rejected, synced in real time
+- Team verification by an admin
+- Full CRUD on opportunities
+- Dark / light mode
+- English / French
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Flutter · Dart · Firebase Authentication · Cloud Firestore · Provider
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run
+
+```bash
+flutter pub get
+flutter run
+```
+
+Requires a Firebase project with Email/Password auth and Cloud Firestore enabled.
+
+## Author
+
+Sarah Gasaro — African Leadership University, Kigali
