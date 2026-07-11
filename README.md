@@ -5,11 +5,11 @@ A sports opportunity marketplace for the ALU ecosystem, built with Flutter and F
 ## Features
 
 - Role-based authentication (athlete, team, admin)
-- Skill matching — opportunities ranked by how well they fit an athlete's skills
+- Skill matching: opportunities ranked by how well they fit an athlete's skills
 - Application pipeline: applied → shortlisted → interview → accepted / rejected, synced in real time
 - Team verification by an admin
 - Full CRUD on opportunities
-- Dark / light mode
+- Dark / Light mode
 - English / French
 
 ## Tech Stack
@@ -27,4 +27,5 @@ Requires a Firebase project with Email/Password auth and Cloud Firestore enabled
 
 ## Author
 
-Sarah Gasaro — African Leadership University, Kigali
+Sarah Gasaro 
+African Leadership University, Kigali
